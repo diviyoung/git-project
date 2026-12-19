@@ -7,3 +7,8 @@
 4. Уведомления о сроках выполнения
 5. Статистика и аналитика прогресса
 6. Экспорт отчётов в PDF
+
+## Выбранный стек:
+- Frontend: HTML, CSS, JavaScript (React)
+- Backend: Python (FastAPI)
+- База данных: PostgreSQL
