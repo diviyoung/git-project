@@ -1,0 +1,9 @@
+cat << 'EOF' > .gitignore
+.DS_Store
+.env
+*.log
+venv/
+node_modules/
+dist/
+build/
+EOF
